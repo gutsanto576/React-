@@ -1,6 +1,6 @@
 import Header from './components/Header'
 import Footer from './components/Footer'
-import Renderlist from './components/renderlist'
+import Renderlist from './components/Renderlist'
 
 import './App.css'
 import PropsTut from './components/PropsTut'
